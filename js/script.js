@@ -8,10 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const yearEl = document.getElementById('currentYear');
     if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-    /* ---------- Fecha legal ---------- */
+    /* ---------- Fecha legal (Siempre una semana antes de hoy) ---------- */
     const legalDateEl = document.getElementById('legalDate');
     if (legalDateEl) {
-        legalDateEl.textContent = new Date().toLocaleDateString('es-ES', {
+        const today = new Date();
+        // Restamos 7 días (una semana antes)
+        today.setDate(today.getDate() - 7);
+        
+        legalDateEl.textContent = today.toLocaleDateString('es-ES', {
             year: 'numeric', month: 'long', day: 'numeric'
         });
     }
