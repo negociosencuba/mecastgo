@@ -6,7 +6,9 @@
     <title>Página no encontrada | Mecanógrafo-STGO</title>
     <meta name="description" content="La página que buscas no existe. Vuelve al inicio de Mecanógrafo-STGO.">
     <meta name="robots" content="noindex">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    
+    <!-- Favicon usando el logo circular -->
+    <link rel="icon" href="img/logo-circular.webp" type="image/webp">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,13 +16,10 @@
 
     <header class="site-header">
         <div class="header-inner">
-            <a href="index.html" class="logo" aria-label="Mecanógrafo-STGO, ir al inicio">
-                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <rect x="2" y="8" width="36" height="24" rx="4" stroke="currentColor" stroke-width="2.5"/>
-                    <path d="M8 16H12M16 16H20M24 16H28M32 16H32.01M8 24H12M16 24H20M24 24H28M32 24H32.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                    <path d="M14 30H26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-                <span class="logo-text">Mecanógrafo<span class="logo-accent">-STGO</span></span>
+            <!-- LOGO CIRCULAR EN EL HEADER -->
+            <a href="index.html" class="logo" aria-label="Mecanógrafo, ir al inicio">
+                <img src="img/logo-circular.webp" alt="Logo Mecanógrafo" style="width: 45px; height: 45px; object-fit: contain;">
+                <span class="logo-text">Mecanógrafo<span class="logo-accent">.scu</span></span>
             </a>
 
             <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primary-nav">
@@ -52,14 +51,21 @@
     <footer class="site-footer">
         <div class="container">
             <div class="footer-grid">
+                <!-- FOOTER CON EL LOGO CIRCULAR -->
                 <div class="footer-brand">
-                    <span class="logo-text">Mecanógrafo<span class="logo-accent">-STGO</span></span>
-                    <p>Precisión que se siente. Palabras que vuelan.</p>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; justify-content: center;">
+                        <img src="img/logo-circular.webp" alt="Logo Mecanógrafo" style="width: 40px; height: 40px; object-fit: contain;">
+                        <span class="logo-text" style="margin-bottom: 0;">Mecanógrafo<span class="logo-accent">.scu</span></span>
+                    </div>
+                    <p>Digitaliza tu trabajo, optimiza tu tiempo.</p>
                 </div>
+                
                 <div class="footer-links">
-                    <a href="privacidad.html">Política de privacidad</a>
-                    <a href="terminos.html">Términos de servicio</a>
+                    <a href="privacidad.html">Privacidad</a>
+                    <a href="terminos.html">Términos</a>
+                    <a href="tarjeta.html">Tarjeta Digital</a>
                 </div>
+                
                 <div class="footer-social">
                     <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2H15C13.3431 2 12 3.34315 12 5V8H9V12H12V22H16V12H19L20 8H16V5C16 4.44772 16.4477 4 17 4H20V2H18Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -69,7 +75,7 @@
                     </a>
                 </div>
             </div>
-            <p class="footer-copy">&copy; <span id="currentYear"></span> Mecanógrafo-STGO. Todos los derechos reservados.</p>
+            <p class="footer-copy">&copy; <span id="currentYear"></span> Mecanógrafo. Todos los derechos reservados.</p>
         </div>
     </footer>
 
