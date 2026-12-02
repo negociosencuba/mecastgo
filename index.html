@@ -1,400 +1,108 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mecanógrafo | Transcripción Profesional y Asesoría Informática</title>
-    <meta name="description" content="Digitalizo tus documentos, organizo tus datos y te ayudo con tus necesidades informáticas en Santiago de Cuba. Puntualidad, confidencialidad y revisión cuidadosa.">
-    <link rel="canonical" href="https://mecanografo-stgo.cu/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sitio en mantenimiento</title>
+<style>
+  :root{
+    --bg:#0B1220;
+    --bg2:#131C2E;
+    --accent:#29B6F6;
+    --text:#F4F6FA;
+    --muted:#8B97AD;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{height:100%;}
+  body{
+    font-family:'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at 30% 20%, var(--bg2), var(--bg) 70%);
+    color:var(--text);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100%;
+    padding: max(20px, env(safe-area-inset-top)) 24px max(48px, env(safe-area-inset-bottom));
+    text-align:center;
+    overflow-x:hidden;
+  }
+  .wrap{ max-width:640px; width:100%; margin:auto; }
 
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mecanografo-stgo.cu/">
-    <meta property="og:title" content="Mecanógrafo | Tu información, organizada. Tu trabajo más fácil.">
-    <meta property="og:description" content="Transcripción, digitalización, bases de datos y asesoría informática. Confía en un servicio profesional.">
-    
-    <!-- Favicon usando el logo circular -->
-    <link rel="icon" href="img/logo-circular.webp" type="image/webp">
-    <link rel="stylesheet" href="css/style.css">
+  .gear{
+    width:120px; height:120px; margin:0 auto 32px;
+    animation: spin 9s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce){ .gear{animation:none;} }
+  .gear circle{fill:none; stroke:var(--accent); stroke-width:3; opacity:0.5;}
+  @keyframes spin{ to{ transform:rotate(360deg); } }
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Mecanógrafo - Transcripción Profesional",
-      "description": "Digitalización de documentos, organización de datos y asesoría informática.",
-      "url": "https://mecanografo-stgo.cu/",
-      "telephone": "+5355635471",
-      "email": "mecanografo.scu@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Santiago de Cuba",
-        "addressCountry": "CU"
-      },
-      "openingHours": "Mo-Sa 09:00-18:00",
-      "sameAs": ["https://facebook.com/", "https://instagram.com/"]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [{
-        "@type": "Question",
-        "name": "¿Cómo garantizan la confidencialidad de mis documentos?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Trato tu información con absoluta reserva. Los archivos se eliminan de mis sistemas una vez entregado el trabajo."}
-      }, {
-        "@type": "Question",
-        "name": "¿Qué formatos de archivo aceptan?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Acepto PDF, Word, Excel, imágenes (JPG/PNG) y audios en MP3 o WAV. Entrego el resultado en el formato que necesites."}
-      }, {
-        "@type": "Question",
-        "name": "¿Realizan asesoría informática a domicilio?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Sí, ofrezco asesoría presencial y a distancia para instalación de programas, configuración y solución de problemas."}
-      }]
-    }
-    </script>
+  h1{
+    font-size:clamp(28px, 5vw, 40px);
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:16px;
+  }
+  p.sub{
+    font-size:clamp(15px,2.4vw,18px);
+    color:var(--muted);
+    line-height:1.6;
+    max-width:480px;
+    margin:0 auto 32px;
+  }
+
+  .bar-track{
+    width:100%; max-width:360px; height:8px; border-radius:6px;
+    background:rgba(255,255,255,0.08);
+    margin:0 auto 8px; overflow:hidden;
+  }
+  .bar-fill{
+    height:100%; width:70%; border-radius:6px;
+    background:linear-gradient(90deg, var(--accent), #0D6EFD);
+  }
+  .bar-label{ font-size:13px; color:var(--muted); margin-bottom:40px; }
+
+  .contact{
+    display:flex; flex-wrap:wrap; gap:14px; justify-content:center;
+    margin-bottom:28px;
+  }
+  .contact a{
+    color:var(--text); text-decoration:none; font-size:14px;
+    border:1px solid rgba(255,255,255,0.15); padding:10px 18px;
+    border-radius:999px; transition:border-color .2s;
+  }
+  .contact a:hover{ border-color:var(--accent); }
+
+  footer{ font-size:13px; color:var(--muted); margin-top:20px; }
+  footer strong{ color:var(--text); }
+</style>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Saltar al contenido</a>
+  <div class="wrap">
 
-    <header class="site-header">
-        <div class="header-inner">
-            <!-- LOGO CIRCULAR EN EL HEADER (Pequeño) -->
-            <a href="index.html" class="logo" aria-label="Mecanógrafo, ir al inicio">
-                <img src="img/logo-circular.webp" alt="Logo Mecanógrafo" style="width: 45px; height: 45px; object-fit: contain;">
-                <span class="logo-text">Mecanógrafo<span class="logo-accent">.scu</span></span>
-            </a>
+    <svg class="gear" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="42"/>
+      <circle cx="50" cy="50" r="30" stroke-dasharray="6 6"/>
+    </svg>
 
-            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
-                <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
-            </button>
+    <h1>Estamos mejorando este Sitio Web</h1>
+    <p class="sub">
+      Estamos trabajando para ofrecerte una mejor experiencia.
+      Volveremos a estar en línea muy pronto — Gracias por tu paciencia.
+    </p>
 
-            <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
-                <ul>
-                    <li><a href="#nosotros">Quiénes somos</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="catalogo.html">Catálogo</a></li>
-                    <li><a href="#proceso">Cómo trabajamos</a></li>
-                    <li><a href="#opiniones">Opiniones</a></li>
-                    <li><a href="#contacto" class="nav-cta">Contacto</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <div class="bar-track"><div class="bar-fill"></div></div>
+    <div class="bar-label">Trabajo en progreso</div>
 
-    <main id="main-content">
-        <!-- HERO -->
-        <section class="hero" aria-labelledby="hero-title">
-            
-            <!-- TU BANNER ORIGINAL (Intacto) -->
-            <div style="width: 100%; max-width: 1200px; margin: 0 auto 3rem auto; padding: 0 1rem;">
-                <img src="img/banner.webp" alt="Mecanógrafo.scu - Tu texto, en las mejores manos" style="width: 100%; height: auto; display: block; border-radius: var(--radius-lg);">
-            </div>
+    <div class="contact">
+      <a href="mailto:techsolutions.cuba@gmail.com">✉ techsolutions.cuba@gmail.com</a>
+      <a href="https://wa.me/5358250828">📱 WhatsApp</a>
+    </div>
 
-            <!-- TEXTO Y EL LOGO CIRCULAR GRANDE (Reemplazando el monitor) -->
-            <div class="hero-main-content">
-                <div class="hero-content">
-                    <p class="hero-kicker">Confía en un servicio profesional</p>
-                    <h1 id="hero-title">Tu información, <span class="highlight">organizada</span>.<br>Tu trabajo más fácil.</h1>
-                    <p class="hero-subtitle">Digitalizo tus documentos, organizo tus datos y te ayudo con tus necesidades informáticas de forma clara, precisa y en el menor tiempo posible.</p>
-                    <div class="hero-actions">
-                        <a href="https://wa.me/5355635471?text=Hola,%20necesito%20un%20presupuesto%20para%20un%20servicio" target="_blank" rel="noopener noreferrer" class="btn-primary">Solicitar presupuesto</a>
-                        <a href="catalogo.html" class="btn-secondary">Ver catálogo</a>
-                    </div>
-                </div>
-                
-                <!-- AQUÍ ESTÁ EL LOGO CIRCULAR GRANDE EN LUGAR DEL MONITOR -->
-                <div class="hero-visual">
-                    <img src="img/logo-circular.webp" alt="Mecanógrafo - Identidad Visual" style="width: 100%; max-width: 400px; height: auto; display: block; object-fit: contain;">
-                </div>
-            </div>
-        </section>
-
-        <!-- FRANJA DE CIFRAS / DIFERENCIALES -->
-        <section class="stats-bar" aria-label="Diferenciales del servicio">
-            <div class="container stats-grid">
-                <div class="stat-item">
-                    <span class="stat-icon" aria-hidden="true">🎯</span>
-                    <span class="stat-label">Puntualidad en cada entrega</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-icon" aria-hidden="true">🔒</span>
-                    <span class="stat-label">Confidencialidad de tu información</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-icon" aria-hidden="true">✔️</span>
-                    <span class="stat-label">Revisión cuidadosa de cada trabajo</span>
-                </div>
-                <div class="stat-item">
-                    <span class="stat-icon" aria-hidden="true">👤</span>
-                    <span class="stat-label">Atención personalizada y trato serio</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- QUIÉNES SOMOS -->
-        <section id="nosotros" class="section section-alt" aria-labelledby="nosotros-title">
-            <div class="container">
-                
-                <!-- LA IMAGEN HORIZONTAL DE LUJO -->
-                <div style="width: 100%; max-width: 1000px; margin: 0 auto 3rem auto;">
-                    <img src="img/cabecera-lujo.webp" alt="Mecanógrafo - Transcripción Profesional y Asesoría Informática" style="width: 100%; height: auto; display: block; border-radius: var(--radius-lg);">
-                </div>
-
-                <p class="section-kicker">Digitaliza tu trabajo, optimiza tu tiempo.</p>
-                <h2 id="nosotros-title">No solo transcribo. Organizo tu mundo digital.</h2>
-                <p class="section-intro">Cada documento y cada archivo que pasa por mis manos recibe una revisión cuidadosa. Mi objetivo no es solo quitarte el trabajo de encima, sino garantizar que tu información quede impecable, segura y lista para usar.</p>
-                
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h3>¿Por qué confiar en mí?</h3>
-                        <p>Entiendo que tu información es valiosa. Por eso, mi servicio se basa en tres pilares: <strong>puntualidad</strong> (cumplo los plazos acordados), <strong>confidencialidad</strong> (lo que me envías es secreto) y <strong>calidad</strong> (no entrego nada sin revisarlo dos veces).</p>
-                        <h3>Servicios presenciales y a distancia</h3>
-                        <p>Ya sea que necesites digitalizar un archivo, organizar una base de datos en Excel o recibir asesoría para resolver un problema en tu PC, puedo ayudarte tanto de forma presencial como a distancia, adaptándome a tu comodidad.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICIOS -->
-        <section id="servicios" class="section" aria-labelledby="servicios-title">
-            <div class="container">
-                <p class="section-kicker">Nuestros servicios</p>
-                <h2 id="servicios-title">Soluciones claras y precisas</h2>
-                
-                <div class="services-grid">
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg viewBox="0 0 56 56" fill="none"><rect x="6" y="10" width="44" height="36" rx="4" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M16 22H40M16 30H36M16 38H30" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-                        </div>
-                        <h3>Transcripción de documentos y audios</h3>
-                        <p>De forma clara, precisa y en el menor tiempo posible.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg viewBox="0 0 56 56" fill="none"><path d="M12 16H44V42H12V16Z" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M12 16L28 30L44 16" stroke="var(--color-accent)" stroke-width="2.5" stroke-linejoin="round"/></svg>
-                        </div>
-                        <h3>Digitalización y conversión de archivos</h3>
-                        <p>PDF, Word, Excel y otros formatos.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg viewBox="0 0 56 56" fill="none"><rect x="14" y="8" width="28" height="40" rx="3" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M22 18H34M22 26H34M22 34H30" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-                        </div>
-                        <h3>Captura y organización de datos</h3>
-                        <p>Listas, tablas y registros en Excel.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="20" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M28 16V28L36 34" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-                        </div>
-                        <h3>Corrección de ortografía y redacción</h3>
-                        <p>Documentos limpios, profesionales y sin errores.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                            <svg viewBox="0 0 56 56" fill="none"><path d="M18 12H38L46 20V44H18V12Z" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M38 12V20H46" stroke="var(--color-accent)" stroke-width="2.5"/><path d="M26 30H38M26 36H34" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-                        </div>
-                        <h3>Asesoría informática</h3>
-                        <p>Presencial y a distancia. Instalación, configuración, uso de programas y solución de problemas.</p>
-                    </article>
-                </div>
-
-                <div class="section-cta">
-                    <a href="catalogo.html" class="btn-primary">Ver todos los servicios en detalle</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROCESO DE TRABAJO -->
-        <section id="proceso" class="section section-alt" aria-labelledby="proceso-title">
-            <div class="container">
-                <p class="section-kicker">Cómo trabajamos</p>
-                <h2 id="proceso-title">Así de fácil es trabajar conmigo</h2>
-                <div class="process-grid">
-                    <article class="process-step">
-                        <span class="process-number" aria-hidden="true">01</span>
-                        <h3>Contacto</h3>
-                        <p>Me escribes por WhatsApp o correo contándome qué necesitas digitalizar, transcribir u organizar.</p>
-                    </article>
-                    <article class="process-step">
-                        <span class="process-number" aria-hidden="true">02</span>
-                        <h3>Presupuesto</h3>
-                        <p>Te envío el presupuesto sin compromiso y acordamos el plazo de entrega y la forma de pago.</p>
-                    </article>
-                    <article class="process-step">
-                        <span class="process-number" aria-hidden="true">03</span>
-                        <h3>Revisión cuidadosa</h3>
-                        <p>Realizo el trabajo aplicando mi política de confidencialidad y reviso cada detalle antes de entregar.</p>
-                    </article>
-                    <article class="process-step">
-                        <span class="process-number" aria-hidden="true">04</span>
-                        <h3>Entrega</h3>
-                        <p>Recibes tu información organizada y lista para usar. Si necesitas un ajuste, lo solucionamos.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- OPINIONES -->
-        <section id="opiniones" class="section" aria-labelledby="opiniones-title">
-            <div class="container">
-                <p class="section-kicker">Opiniones</p>
-                <h2 id="opiniones-title">Lo que dicen quienes confían en mí</h2>
-                <div class="carousel" role="region" aria-label="Carrusel de opiniones">
-                    <button class="carousel-btn carousel-prev" aria-label="Anterior">‹</button>
-                    <div class="carousel-viewport">
-                        <div class="carousel-track" id="carousel-track">
-                            <blockquote class="testimonial-card">
-                                <div class="testimonial-stars">★★★★★</div>
-                                <p>"Necesitaba organizar los datos de mi negocio en Excel. Me lo entregó perfecto, con fórmulas incluidas. Excelente atención."</p>
-                                <footer><cite>— Carlos M.</cite><span>Emprendedor</span></footer>
-                            </blockquote>
-                            <blockquote class="testimonial-card">
-                                <div class="testimonial-stars">★★★★★</div>
-                                <p>"Me ayudó a recuperar archivos de una memoria USB y me instaló los programas que necesitaba. Muy profesional."</p>
-                                <footer><cite>— Laura P.</cite><span>Estudiante</span></footer>
-                            </blockquote>
-                            <blockquote class="testimonial-card">
-                                <div class="testimonial-stars">★★★★★</div>
-                                <p>"Le envié audios de reuniones larguísimas y me devolvió las transcripciones al día siguiente. Rapidez y confidencialidad total."</p>
-                                <footer><cite>— Ing. Roberto V.</cite><span>Directivo</span></footer>
-                            </blockquote>
-                        </div>
-                    </div>
-                    <button class="carousel-btn carousel-next" aria-label="Siguiente">›</button>
-                    <div class="carousel-dots" role="tablist"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ -->
-        <section id="faq" class="section section-alt" aria-labelledby="faq-title">
-            <div class="container">
-                <p class="section-kicker">Preguntas frecuentes</p>
-                <h2 id="faq-title">Resolvemos tus dudas</h2>
-                <div class="faq-list">
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">¿Cómo garantizan la confidencialidad?<span class="faq-icon">+</span></button>
-                        <div class="faq-answer"><p>Trato tu información con absoluta reserva. Los archivos se eliminan de mis sistemas una vez entregado el trabajo.</p></div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">¿Qué formatos aceptan?<span class="faq-icon">+</span></button>
-                        <div class="faq-answer"><p>Acepto PDF, Word, Excel, imágenes (JPG/PNG) y audios en MP3 o WAV. Entrego el resultado en el formato que necesites.</p></div>
-                    </div>
-                    <div class="faq-item">
-                        <button class="faq-question" aria-expanded="false">¿Realizan asesoría a domicilio?<span class="faq-icon">+</span></button>
-                        <div class="faq-answer"><p>Sí, ofrezco asesoría presencial y a distancia para instalación de programas, configuración y solución de problemas.</p></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACTO -->
-        <section id="contacto" class="section" aria-labelledby="contacto-title">
-            <div class="container">
-                <p class="section-kicker">Contacto</p>
-                <h2 id="contacto-title">¿Listo para organizar tu información?</h2>
-                
-                <div class="contact-grid">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <span class="contact-label">WhatsApp</span>
-                            <a href="https://wa.me/5355635471" class="contact-link" target="_blank" rel="noopener noreferrer">+53 55635471</a>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-label">Correo</span>
-                            <a href="mailto:mecanografo.scu@gmail.com" class="contact-link">mecanografo.scu@gmail.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-label">Ubicación</span>
-                            <p class="contact-text">Carlos Aponte #17A e/Trinidad y Figueredo Rpto. Sueño, Santiago de Cuba. Cuba</p>
-                        </div>
-                        <div class="map-container">
-						<iframe 
-						src="https://maps.google.com/maps?q=20.024940,-75.817972&z=16&output=embed" 
-						width="100%" 
-						height="250" 
-						style="border:0;" 
-						allowfullscreen="" 
-						loading="lazy" 
-						referrerpolicy="no-referrer-when-downgrade" 
-						title="Ubicación exacta de Mecanógrafo en Santiago de Cuba">
-						</iframe>
-                  </div>
-              </div>                    
-                    <div class="contact-form-container">
-                        <h3>Envíame un mensaje</h3>
-                        <form id="contact-form" class="contact-form">
-                            <div class="form-group">
-                                <label for="name">Nombre</label>
-                                <input type="text" id="name" required placeholder="Tu nombre">
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Teléfono</label>
-                                <input type="tel" id="phone" required placeholder="Tu número">
-                            </div>
-                            <div class="form-group">
-                                <label for="service">Asunto</label>
-                                <select id="service" required>
-                                    <option value="">Selecciona un servicio</option>
-                                    <option value="Transcripción">Transcripción</option>
-                                    <option value="Digitalización">Digitalización</option>
-                                    <option value="Datos Excel">Datos Excel</option>
-                                    <option value="Corrección">Corrección</option>
-                                    <option value="Asesoría">Asesoría Informática</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Mensaje</label>
-                                <textarea id="message" rows="4" required placeholder="Cuéntame qué necesitas..."></textarea>
-                            </div>
-                            <button type="submit" class="btn-primary">Enviar por WhatsApp</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <!-- FOOTER CON EL LOGO CIRCULAR -->
-                <div class="footer-brand">
-                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; justify-content: center;">
-                        <img src="img/logo-circular.webp" alt="Logo Mecanógrafo" style="width: 40px; height: 40px; object-fit: contain;">
-                        <span class="logo-text" style="margin-bottom: 0;">Mecanógrafo<span class="logo-accent">.scu</span></span>
-                    </div>
-                    <p>Digitaliza tu trabajo, optimiza tu tiempo.</p>
-                </div>
-                
-                <div class="footer-links">
-                    <a href="privacidad.html">Privacidad</a>
-                    <a href="terminos.html">Términos</a>
-                    <a href="tarjeta.html">Tarjeta Digital</a>
-                </div>
-                
-                <div class="footer-social">
-                    <a href="https://facebook.com/mecastgo" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 2H15C13.3431 2 12 3.34315 12 5V8H9V12H12V22H16V12H19L20 8H16V5C16 4.44772 16.4477 4 17 4H20V2H18Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-                    </a>
-                    <a href="https://instagram.com/mecastgo" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
-                    </a>
-                </div>
-            </div>
-            <p class="footer-copy">&copy; <span id="currentYear"></span> Mecanógrafo. Todos los derechos reservados.</p>
-        </div>
+    <footer>
+      <strong>Equipo de diseño web - TechSolutions Cuba</strong>.
     </footer>
-
-    <!-- Botón flotante WhatsApp -->
-    <a href="https://wa.me/5355635471?text=Hola,%20vengo%20de%20la%20web%20y%20quiero%20solicitar%20un%20presupuesto" class="floating-wa" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
-    </a>
-
-    <script src="js/script.js"></script>
+    <div class="bar-label">Vuelva pronto</div>
+  </div>
 </body>
 </html>
